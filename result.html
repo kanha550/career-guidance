@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Career Result</title>
+  <link rel="stylesheet" href="./result.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Your Career Suggestion</h2>
+    <p id="careerText"></p>
+    <a href="index.html"><button>Back</button></a>
+  </div>
+
+  <script>
+    // Fetch suggestion from localStorage
+    const suggestion = localStorage.getItem("careerSuggestion");
+    document.getElementById("careerText").innerText = suggestion;
+  </script>
+</body>
+</html>

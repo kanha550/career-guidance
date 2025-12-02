@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Career Guidance</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<div class="carrer">
+  <div class="container">
+    <h2>Career Guidance</h2>
+    <form id="careerForm">
+      <label for="marks10">10th Marks (%)</label>
+      <input type="number" id="marks10" required>
+
+      <label for="marks12">12th Marks (%)</label>
+      <input type="number" id="marks12" required>
+
+      <label for="subject">Interested Subject</label>
+      <select id="subject" required>
+        <option value="">-- Select Subject --</option>
+        <option value="science">Science</option>
+        <option value="commerce">Commerce</option>
+        <option value="arts">Arts</option>
+        <option value="computer">Computer Science</option>
+      </select>
+
+      <button type="button" onclick="suggestCareer()">Get Career Option</button>
+    </form>
+  </div>
+</div>
+<div>
+  <marquee direction="right"class="direction">This is help us to get carrer option accourding to my 10th, 12th, and my Interested Subject </marquee>
+</div>
+  
+
+
+  <script src="./index.js"></script>
+</body>
+</html>
